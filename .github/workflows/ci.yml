@@ -94,7 +94,7 @@ jobs:
           MAVEN_OPTS: "-Dmaven.repo.local=${{ github.workspace }}/repository"
       # Test root Readme
       - name: jbang
-        uses: jbangdev/jbang-action@8cf271733fc478c97378f5a5b063be389ba443a6 # tag=v0.137.0
+        uses: jbangdev/jbang-action@d075922cbe5c73ac833283e8231618131dafd2d2 # tag=v0.137.0
         with:
           script: README.md
         env:
